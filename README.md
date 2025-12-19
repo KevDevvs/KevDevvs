@@ -1,6 +1,6 @@
 # 👨‍💻 Keven Silva
 
-**`Desenvolvedor de RPA`**
+**`RPA`** **`FullStack`** **`Artist`**
 
 Bem vindo! Sou Desenvolvedor de RPA em uma empresa de RH e atualmente utilizo Python como minha principal linguagem.
 
